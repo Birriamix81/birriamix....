@@ -1,3 +1,4 @@
+
 // MENÚ PARA CELULAR
 const menuToggle = document.getElementById("menuToggle");
 const mainNav = document.getElementById("mainNav");
@@ -391,30 +392,55 @@ const establecimientos = [
     direccion: "5 de Febrero 13, local 3, 47950 Jesús María, Jalisco",
     tipo: "Otro punto de venta",
     mapa: "https://maps.app.goo.gl/ggDVMQVS9w2XYutJA"
+  },
+
+  // JOCOTEPEC
+  {
+    zona: "jocotepec",
+    nombre: "Beto´s Carnicería",
+    direccion: "Calle Morelos Pte 16, Jocotepec Centro, 45800 Jocotepec, Jalisco",
+    tipo: "Carnicería",
+    mapa: "https://maps.app.goo.gl/aaXk5SnYf1jgn6sx8"
+  },
+  {
+    zona: "jocotepec",
+    nombre: "Carnicería La Fortuna",
+    direccion: "C. Hidalgo Eje Sur 3, Jocotepec Centro, 45800 Jocotepec, Jalisco",
+    tipo: "Carnicería",
+    mapa: "https://maps.app.goo.gl/4wwKDQpwojQLHK9C8"
+  },
+  {
+    zona: "jocotepec",
+    nombre: "Carnicería Ibarra",
+    direccion: "Calle Morelos Pte 37, Jocotepec Centro, 45800 Jocotepec, Jalisco",
+    tipo: "Carnicería",
+    mapa: "https://maps.app.goo.gl/WoCMucbQcJUjb6WR8"
+  },
+  {
+    zona: "jocotepec",
+    nombre: "Carnicería Freddy",
+    direccion: "Calle Morelos Pte 35C, Jocotepec Centro, 45800 Jocotepec, Jalisco",
+    tipo: "Carnicería",
+    mapa: "https://maps.app.goo.gl/Q32jNBYxC74g2Jkv7"
+  },
+
+  // NUEVAS CARNICERÍAS
+  {
+    zona: "san-ignacio",
+    nombre: "Carnicería El Chico",
+    direccion: "Ejército Nacional 123, 47190 San Ignacio Cerro Gordo, Jalisco",
+    tipo: "Carnicería",
+    mapa: "https://maps.app.goo.gl/zDdom6Q9xejKLLMBA"
+  },
+  {
+    zona: "san-miguel",
+    nombre: "Carnicería El Padrecito",
+    direccion: "Aquiles Serdán 1g, Cantería, 47140 San Miguel el Alto, Jalisco",
+    tipo: "Carnicería",
+    mapa: "https://maps.app.goo.gl/4vX1bE6wTzGeLVGW7"
   }
 ];
-Jocotepec: [
-    {
-        nombre: "Beto´s Carnicería",
-        direccion: "Calle Morelos Pte 16, Jocotepec Centro, 45800 Jocotepec, Jal.",
-        mapa: "https://maps.app.goo.gl/aaXk5SnYf1jgn6sx8"
-    },
-    {
-        nombre: "Carnicería La Fortuna",
-        direccion: "C. Hidalgo Eje Sur 3, Jocotepec Centro, 45800 Jocotepec, Jal.",
-        mapa: "https://maps.app.goo.gl/4wwKDQpwojQLHK9C8"
-    },
-    {
-        nombre: "Carnicería Ibarra",
-        direccion: "Calle Morelos Pte 37, Jocotepec Centro, 45800 Jocotepec, Jal.",
-        mapa: "https://maps.app.goo.gl/WoCMucbQcJUjb6WR8"
-    },
-    {
-        nombre: "Carnicería Freddy",
-        direccion: "Calle Morelos Pte 35C, Jocotepec Centro, 45800 Jocotepec, Jal.",
-        mapa: "https://maps.app.goo.gl/Q32jNBYxC74g2Jkv7"
-    }
-],
+
 // NOMBRES DE LAS ZONAS
 const nombresZonas = {
   "arandas": "Arandas, Jalisco",
@@ -427,7 +453,7 @@ const nombresZonas = {
   "santa-ana": "Santa Ana Pacueco, Guanajuato",
   "san-miguel": "San Miguel el Alto, Jalisco",
   "chapala": "Chapala y alrededores",
-  "tepatitlan": "Tepatitlán de Morelos, Jalisco"
+  "tepatitlan": "Tepatitlán de Morelos, Jalisco",
   "jocotepec": "Jocotepec, Jalisco"
 };
 
